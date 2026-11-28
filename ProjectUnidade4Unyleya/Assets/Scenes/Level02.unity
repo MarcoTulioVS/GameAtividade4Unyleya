@@ -1702,6 +1702,7 @@ MonoBehaviour:
   anim: {fileID: 645070994}
   isAttacking: 0
   isDefending: 0
+  particleAttack: {fileID: 0}
 --- !u!95 &645070994 stripped
 Animator:
   m_CorrespondingSourceObject: {fileID: 8422892626592999198, guid: 214e08cd5e5d74c458e2a81b7ec2c84c, type: 3}
@@ -2372,8 +2373,8 @@ MonoBehaviour:
   coins: 0
   coinsText: {fileID: 758821343}
   uiGameOver: {fileID: 2027468478}
-  treeQuantity: 0
-  uiLevelComplete: {fileID: 0}
+  treeQuantity: 10
+  uiLevelComplete: {fileID: 1782782137}
 --- !u!4 &815282707 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 1635486046816618910, guid: 7fd3fcb8c5e113141aac7efac2369761, type: 3}
@@ -4197,6 +4198,11 @@ PrefabInstance:
 Transform:
   m_CorrespondingSourceObject: {fileID: 1845192157696273994, guid: d58a349f603e85943b3ce9ef551a0031, type: 3}
   m_PrefabInstance: {fileID: 1735898575}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &1782782137 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 940762178167934950, guid: 5b5cfa74f41099347a989bb8e41680ff, type: 3}
+  m_PrefabInstance: {fileID: 2904983579276161333}
   m_PrefabAsset: {fileID: 0}
 --- !u!1001 &1796068873
 PrefabInstance:

@@ -9,7 +9,7 @@ public class Ghost : MonoBehaviour
     private void Movement()
     {
         transform.Translate(new Vector3(0, 0, speed * Time.deltaTime));
-        StartCoroutine(Vanish());
+        StartCoroutine(StopMovement());
     }
 
     private void Update()
@@ -20,10 +20,10 @@ public class Ghost : MonoBehaviour
         }
     }
 
-    IEnumerator Vanish()
+    IEnumerator StopMovement()
     {
-        yield return new WaitForSeconds(3f);
-        Destroy(gameObject);
+        yield return new WaitForSeconds(1.5f);
+        speed=0;
     }
 
     void OnTriggerEnter(Collider collider)

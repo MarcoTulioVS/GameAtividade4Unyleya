@@ -19,12 +19,14 @@ public class Chest : MonoBehaviour
     public void Open()
     {
         anim.SetBool("open", true);
+        
     }
 
     IEnumerator StartMovement()
     {
         yield return new WaitForSeconds(1f);
         ghost.SetActive(true);
+        SoundController.instance.PlaySound(SoundController.instance.soundList[3]);
         yield return new WaitForSeconds(0.5f);
         ghost.GetComponent<Ghost>().isMoving = true;
         

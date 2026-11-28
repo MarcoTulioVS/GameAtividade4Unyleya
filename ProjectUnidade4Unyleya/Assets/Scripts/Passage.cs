@@ -15,6 +15,7 @@ public class Passage : MonoBehaviour
         if(collision.gameObject.CompareTag("Player"))
         {
             Open();
+            SoundController.instance.PlaySound(SoundController.instance.soundList[3]);
         }
 
     }

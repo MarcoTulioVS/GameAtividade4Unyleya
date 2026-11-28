@@ -82,6 +82,7 @@ public class Player : MonoBehaviour
             isReady = true;
             anim.SetTrigger("attack");
             particleAttack.SetActive(true);
+            SoundController.instance.PlaySound(SoundController.instance.soundList[2]);
             yield return new WaitForSeconds(0.5f);
             isReady = false;
             isAttacking = false;

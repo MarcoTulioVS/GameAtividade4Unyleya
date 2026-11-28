@@ -42,9 +42,9 @@ public class GameController : MonoBehaviour
         coinsText.text = "x" + coins.ToString();
     }
 
-    public void StartGame()
+    public void StartGame(string name)
     {
-        SceneManager.LoadScene("SampleScene");
+        SceneManager.LoadScene(name);
     }
 
     public void ShowGameOverUI(bool isActive)

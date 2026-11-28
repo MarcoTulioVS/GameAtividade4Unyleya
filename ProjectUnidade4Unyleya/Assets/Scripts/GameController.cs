@@ -35,7 +35,6 @@ public class GameController : MonoBehaviour
     public void AddCoins(int value)
     {
         this.coins += value;
-        Debug.Log("Coins: " + coins);
     }
 
     public void UpdateCoinsText()

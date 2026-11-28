@@ -30,7 +30,6 @@ public class Player : MonoBehaviour
     void Update()
     {
         Movement();
-        //StartCoroutine(ExecuteAttack());
         Attack();
         Defend();
     }
@@ -87,7 +86,6 @@ public class Player : MonoBehaviour
             isReady = false;
             isAttacking = false;
             particleAttack.SetActive(false);
-            //StopCoroutine(ExecuteAttack());
             
 
         }

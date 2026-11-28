@@ -2095,10 +2095,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: LevelComplete
       objectReference: {fileID: 0}
-    - target: {fileID: 940762178167934950, guid: 5b5cfa74f41099347a989bb8e41680ff, type: 3}
-      propertyPath: m_IsActive
-      value: 0
-      objectReference: {fileID: 0}
     - target: {fileID: 6572928627430635785, guid: 5b5cfa74f41099347a989bb8e41680ff, type: 3}
       propertyPath: m_Pivot.x
       value: 0.5

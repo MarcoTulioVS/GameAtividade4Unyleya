@@ -2130,6 +2130,7 @@ MonoBehaviour:
   uiGameOver: {fileID: 2027468478}
   treeQuantity: 10
   uiLevelComplete: {fileID: 1082794197}
+  coinsEnable: 1
 --- !u!4 &815282707 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 1635486046816618910, guid: 7fd3fcb8c5e113141aac7efac2369761, type: 3}

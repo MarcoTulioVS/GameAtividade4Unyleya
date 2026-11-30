@@ -4,6 +4,7 @@ using TMPro;
 public class HudController : MonoBehaviour
 {
     public GameObject text;
+    public GameObject button;
     void Start()
     {
         StartCoroutine(ShowText());
@@ -19,6 +20,7 @@ public class HudController : MonoBehaviour
     {
         yield return new WaitForSeconds(3.5f);
         text.SetActive(true);
+        button.SetActive(true);
     }
 
     

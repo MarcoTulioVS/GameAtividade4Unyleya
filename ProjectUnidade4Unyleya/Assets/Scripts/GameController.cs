@@ -17,6 +17,10 @@ public class GameController : MonoBehaviour
     private int treeQuantity;
 
     public GameObject uiLevelComplete;
+
+    [SerializeField]
+    private bool coinsEnable;
+
     void Start()
     {
         instance = this;
@@ -25,7 +29,7 @@ public class GameController : MonoBehaviour
     
     void Update()
     {
-        if(SceneManager.GetActiveScene().name != "MainMenu")
+        if(coinsEnable)
         {
             UpdateCoinsText();
         }
@@ -60,6 +64,11 @@ public class GameController : MonoBehaviour
     public void NextScene()
     {
         SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex + 1);
+    }
+
+    public void SetScene(int value)
+    {
+        SceneManager.LoadScene(value);
     }
 
     public void AddQuantityTree()

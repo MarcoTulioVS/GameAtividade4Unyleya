@@ -15,8 +15,13 @@ public class PlayerCollision : MonoBehaviour
 
         if (collision.CompareTag("heal"))
         {
+            
+            if (playerHealth.Life < 100)
+            {
+                Destroy(collision.transform.parent.gameObject);
+            }
             playerHealth.FillHealth(10);
-            Destroy(collision.transform.parent.gameObject);
+            
                
         }
     } 

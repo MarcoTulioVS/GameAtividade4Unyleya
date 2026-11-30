@@ -85,7 +85,7 @@ public class Enemy : MonoBehaviour
             isReady = false;
             
         }
-        
+       
     }
 
     public void TakeDamage(float damage)

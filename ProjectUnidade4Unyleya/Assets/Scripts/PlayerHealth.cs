@@ -9,23 +9,17 @@ public class PlayerHealth : MonoBehaviour
 
     private bool isReady;
     
-
+    private void Update() 
+    {
+        GameController.instance.UpdateLife(this);
+    }
     public void TakeDamage(float damage)
     {
         Life -= damage;
-
-        if (Life > 20 && Life <= 30)
-        {
-            GameController.instance.animHeartIcon.SetTrigger("lose");
-        }
-        else if (Life <= 20)
-        {
-            GameController.instance.animHeartIcon.SetTrigger("critical");
-        }
-        
         
         if (Life <= 0)
         {
+            Life=0;
             StartCoroutine(ExecuteDie());
         }
     }
@@ -49,7 +43,6 @@ public class PlayerHealth : MonoBehaviour
             StopCoroutine(ExecuteDie());
             
         }
-        
-        
+           
     }
 }

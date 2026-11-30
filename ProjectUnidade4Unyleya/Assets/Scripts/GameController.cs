@@ -1,10 +1,10 @@
 using UnityEngine;
 using TMPro;
 using UnityEngine.SceneManagement;
+using UnityEngine.UI;
 public class GameController : MonoBehaviour
 {
     public static GameController instance;
-    public Animator animHeartIcon;
 
     public int coins;
 
@@ -20,6 +20,8 @@ public class GameController : MonoBehaviour
 
     [SerializeField]
     private bool coinsEnable;
+
+    public Image lifeImage;
 
     void Start()
     {
@@ -85,5 +87,10 @@ public class GameController : MonoBehaviour
     {
         uiLevelComplete.SetActive(isActive);
         SoundController.instance.PlaySound(SoundController.instance.soundList[0]);
+    }
+
+    public void UpdateLife(PlayerHealth playerHealth)
+    {
+        lifeImage.fillAmount =  playerHealth.Life / 100;
     }
 }

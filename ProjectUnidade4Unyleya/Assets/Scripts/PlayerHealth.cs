@@ -45,4 +45,17 @@ public class PlayerHealth : MonoBehaviour
         }
            
     }
+
+    public void FillHealth(int amount)
+    {
+        if (Life < 100)
+        {
+            Life+=amount;
+        }
+        else
+        {
+            Life = 100;
+        }
+        
+    }
 }

@@ -34,7 +34,7 @@ public class Enemy : MonoBehaviour
     public void Movement()
     {
         float distance = Vector3.Distance(player.transform.position, transform.position);
-        //Debug.Log(distance);
+        
 
         if(distance <= 5f)
         {
@@ -44,7 +44,7 @@ public class Enemy : MonoBehaviour
 
             if(distance <= 2f)
             {
-                Attack();
+                StartCoroutine(StartAttack());
             }
 
         }
@@ -61,12 +61,20 @@ public class Enemy : MonoBehaviour
         StartCoroutine(ExecuteAttack());
     }
 
+    IEnumerator StartAttack()
+    {
+        yield return new WaitForSeconds(2.5f);
+        Attack();
+    }
+
+
     IEnumerator ExecuteAttack()
     {
         
         if(!isReady)
         {
             isReady = true;
+
             anim.SetTrigger("attack");
             
             Collider[] hitPlayer = Physics.OverlapSphere(transform.position, 2f);

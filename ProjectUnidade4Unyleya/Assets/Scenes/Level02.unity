@@ -2252,13 +2252,13 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e40db2d75e8226e448a8e504cc95f36a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GameController
-  animHeartIcon: {fileID: 2094736255}
   coins: 0
   coinsText: {fileID: 758821343}
   uiGameOver: {fileID: 2027468478}
   treeQuantity: 0
   uiLevelComplete: {fileID: 1082794197}
   coinsEnable: 1
+  lifeImage: {fileID: 2094736256}
 --- !u!4 &815282707 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 1635486046816618910, guid: 7fd3fcb8c5e113141aac7efac2369761, type: 3}
@@ -2642,6 +2642,10 @@ PrefabInstance:
     - target: {fileID: 1000010820938182, guid: 7c8e8b5b1558faf4197338ae74bf3275, type: 3}
       propertyPath: m_Name
       value: Heart
+      objectReference: {fileID: 0}
+    - target: {fileID: 114000012285960850, guid: 7c8e8b5b1558faf4197338ae74bf3275, type: 3}
+      propertyPath: m_Type
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 114000012285960850, guid: 7c8e8b5b1558faf4197338ae74bf3275, type: 3}
       propertyPath: m_Color.a
@@ -3729,6 +3733,10 @@ PrefabInstance:
     - target: {fileID: 512311172252402974, guid: 214e08cd5e5d74c458e2a81b7ec2c84c, type: 3}
       propertyPath: m_TagString
       value: sword
+      objectReference: {fileID: 0}
+    - target: {fileID: 7557782719388515998, guid: 214e08cd5e5d74c458e2a81b7ec2c84c, type: 3}
+      propertyPath: life
+      value: 100
       objectReference: {fileID: 0}
     - target: {fileID: 8422892626600249584, guid: 214e08cd5e5d74c458e2a81b7ec2c84c, type: 3}
       propertyPath: m_LocalPosition.x
@@ -5349,6 +5357,17 @@ Animator:
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
   m_WriteDefaultValuesOnDisable: 0
+--- !u!114 &2094736256 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 114000012285960850, guid: 7c8e8b5b1558faf4197338ae74bf3275, type: 3}
+  m_PrefabInstance: {fileID: 1069966870}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2094736251}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!1001 &2119941322
 PrefabInstance:
   m_ObjectHideFlags: 0

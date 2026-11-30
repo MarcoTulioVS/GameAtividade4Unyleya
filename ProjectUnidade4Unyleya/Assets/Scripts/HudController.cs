@@ -10,11 +10,6 @@ public class HudController : MonoBehaviour
         StartCoroutine(ShowText());
     }
 
-    
-    void Update()
-    {
-        
-    }
 
     IEnumerator ShowText()
     {

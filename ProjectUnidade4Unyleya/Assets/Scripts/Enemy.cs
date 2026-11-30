@@ -83,6 +83,7 @@ public class Enemy : MonoBehaviour
             }
             yield return new WaitForSeconds(1f);
             isReady = false;
+            
         }
         
     }
